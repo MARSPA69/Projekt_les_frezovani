@@ -1,7 +1,15 @@
 {
   "buildCommand": null,
   "outputDirectory": ".",
-  "cleanUrls": true,
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/login.html", "destination": "/login", "permanent": true },
+    { "source": "/dashboard.html", "destination": "/dashboard", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/login", "destination": "/login.html" },
+    { "source": "/dashboard", "destination": "/dashboard.html" }
+  ],
   "headers": [
     {
       "source": "/assets/images/(.*)",
