@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://projekt-les-frezovani.vercel.app/sitemap.xml
